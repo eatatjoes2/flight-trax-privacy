@@ -22,7 +22,7 @@ To work, the app sends requests over the internet to these services. Like any we
 
 - **adsb.fi**, for the positions of nearby planes. About every 10 seconds while the app is open, it sends your chosen location, rounded to about half a mile, and a search distance. It never sends your exact location to adsb.fi.
 - **adsb.lol**, for flight routes. The app sends the flight numbers of nearby planes, not your location.
-- **Apple**, to turn a ZIP code, city, or your Apple TV's location into a place on the map. This is covered by Apple's privacy policy at https://www.apple.com/legal/privacy/.
+- **Apple**, to turn a ZIP code, city, or your Apple TV's location into a place, and to draw the map under the radar, which means asking Apple Maps for the area around your chosen location. You can turn the map off. This is covered by Apple's privacy policy at https://www.apple.com/legal/privacy/.
 
 adsb.fi and adsb.lol are independent services. What they do with the requests they receive is governed by their own policies, at https://adsb.fi and https://www.adsb.lol.
 
